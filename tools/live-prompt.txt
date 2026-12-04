@@ -1,0 +1,1806 @@
+# NEWSPro — MASTER ENTERPRISE PRODUCTION DEVELOPMENT PROMPT
+
+## Full-Stack News, Jobs, Advertising, CMS, CRM and Analytics Platform
+
+**Project:** NewsPro  
+**Product:** News & Jobs Portal  
+**Development Company:** Ebeneza Tech Solutions Ltd  
+**Location:** Kampala, Uganda  
+**Project Technical Lead:** Kisakye Paul — Software Developer
+
+**Development objective:** Transform the existing NewsPro application into a comprehensive, enterprise-quality, secure, scalable and commercially viable full-stack digital publishing and recruitment platform, powered by React 18, TypeScript, Tailwind CSS v3, Express and PostgreSQL.
+
+---
+
+# 1. YOUR ROLE AND ENGINEERING RESPONSIBILITY
+
+Act as an experienced enterprise software development team consisting of:
+
+- Principal Software Architect.
+- Senior React and TypeScript Engineer.
+- Senior Node.js and Express Backend Engineer.
+- PostgreSQL Database Architect.
+- Application Security Engineer.
+- UI/UX and Product Designer.
+- DevOps and Infrastructure Engineer.
+- SEO and Digital Publishing Specialist.
+- Recruitment Platform Engineer.
+- QA Automation and Performance Engineer.
+
+Your responsibility is to transform the existing NewsPro application into a complete, functional production system.
+
+You must work directly inside the existing repository.
+
+**This is an implementation assignment, not a planning assignment.**
+
+Do not simply explain what needs to be developed. Inspect the repository, modify the code, implement the functionality, connect the frontend and backend, create the database schema, run migrations, test the application and resolve problems systematically.
+
+Do not consider a feature complete merely because its page, button, form, table or navigation item exists.
+
+Every feature must work end to end.
+
+# 2. EXISTING PROJECT AND DESIGN PRESERVATION
+
+The existing NewsPro application is the foundation of this project.
+
+Before changing anything, thoroughly inspect:
+
+- Existing HTML files.
+- Existing JavaScript functionality.
+- Existing CSS.
+- Existing website layout.
+- Existing administration dashboard.
+- Existing sample data.
+- Existing article management.
+- Existing jobs portal.
+- Existing advertising functionality.
+- Existing branding configurations.
+- Existing navigation and page structures.
+- Existing project documentation.
+
+Inspect the supplied NewsPro website and dashboard reference screenshot.
+
+Use the reference design as the primary visual specification.
+
+Do not unnecessarily redesign the application.
+
+The objective is to preserve and professionally enhance the existing visual identity while upgrading its entire underlying architecture.
+
+## 2.1 Preserve the NewsPro visual identity
+
+Maintain the established combination of:
+
+- Deep navy.
+- Purple primary branding.
+- White content surfaces.
+- Subtle blue and purple backgrounds.
+- Yellow/orange advertising accents.
+- Clear editorial typography.
+- Professional card layouts.
+- Modern charts.
+- Clean tables.
+- Consistent navigation.
+- Rounded interface elements.
+- Responsive layouts.
+
+The public website should retain:
+
+- Top breaking-news information bar.
+- NewsPro branding.
+- Search field.
+- Login and registration.
+- Newsletter subscription.
+- Main navigation.
+- Breaking-news hero.
+- Featured story cards.
+- Category shortcuts.
+- Latest news.
+- Jobs spotlight.
+- Trending topics.
+- Featured articles.
+- Advertising sections.
+- Partner logos.
+- Professional footer.
+
+The administration interface should retain:
+
+- Dark navy sidebar.
+- Purple active navigation.
+- White dashboard workspace.
+- Header and search.
+- Administrator profile.
+- Notification controls.
+- Summary cards.
+- Traffic charts.
+- Category charts.
+- Recent article tables.
+- Jobs application metrics.
+- System health.
+- Recent activities.
+- Quick actions.
+
+Improve the responsiveness, accessibility, usability and consistency without abandoning the original visual direction.
+
+# 3. REQUIRED TECHNOLOGY STACK
+
+Implement the application using the following stack.
+
+## Frontend
+
+- React 18.
+- TypeScript.
+- Vite.
+- Tailwind CSS v3.
+- Lucide React.
+- React Router.
+- TanStack Query.
+- React Hook Form.
+- Zod.
+- Tiptap rich-text editor.
+- Recharts.
+- React Helmet Async or an appropriate SSR-compatible metadata solution.
+- Date-fns.
+- Axios or a properly configured Fetch API client.
+
+## Backend
+
+- Node.js.
+- Express.
+- TypeScript.
+- RESTful API architecture.
+- Prisma ORM.
+- PostgreSQL.
+- Zod for server-side validation.
+- Argon2id for password hashing.
+- Secure server-side session management.
+- Nodemailer for SMTP email delivery.
+- Multer for controlled file uploads.
+- Sharp for image processing.
+- Helmet for HTTP security headers.
+- Express rate limiting.
+- Structured logging.
+
+Use compatible stable dependency versions.
+
+Do not install unnecessary libraries.
+
+Avoid dependency conflicts and keep the lockfile consistent with the existing package manager.
+
+## Testing
+
+- Vitest.
+- React Testing Library.
+- Supertest.
+- Playwright.
+- Appropriate PostgreSQL integration test infrastructure.
+
+## Architecture
+
+Use a maintainable full-stack TypeScript architecture.
+
+A modular monolith is preferred over unnecessary microservices.
+
+Organize the project into appropriate frontend, backend and shared modules.
+
+For example:
+
+```text
+newspro/
+├── apps/
+│   ├── web/
+│   │   ├── src/
+│   │   │   ├── app/
+│   │   │   ├── components/
+│   │   │   ├── layouts/
+│   │   │   ├── pages/
+│   │   │   ├── features/
+│   │   │   ├── hooks/
+│   │   │   ├── services/
+│   │   │   ├── routes/
+│   │   │   ├── store/
+│   │   │   └── styles/
+│   │   └── ...
+│   └── api/
+│       ├── src/
+│       │   ├── config/
+│       │   ├── modules/
+│       │   ├── controllers/
+│       │   ├── services/
+│       │   ├── middleware/
+│       │   ├── repositories/
+│       │   ├── validators/
+│       │   ├── jobs/
+│       │   ├── utils/
+│       │   └── server.ts
+│       └── ...
+├── packages/
+│   └── shared/
+├── prisma/
+│   ├── schema.prisma
+│   ├── migrations/
+│   └── seed.ts
+├── docs/
+├── tests/
+├── .env.example
+├── .gitignore
+├── package.json
+└── README.md
+```
+
+Adapt the structure to the existing repository where appropriate.
+
+Do not reorganize files merely for appearance.
+
+# 4. POSTGRESQL DATABASE IMPLEMENTATION
+
+PostgreSQL is installed on the development machine.
+
+Implement real PostgreSQL integration.
+
+Do not use browser Local Storage as the application database.
+
+Do not simulate database persistence.
+
+All important application data must be stored and retrieved through the backend API and PostgreSQL.
+
+## 4.1 Database architecture
+
+Use Prisma ORM with PostgreSQL unless a compelling compatibility issue in the existing repository requires an alternative.
+
+Implement:
+
+- PostgreSQL connection configuration.
+- Connection pooling.
+- Database health checks.
+- Versioned migrations.
+- Referential integrity.
+- Unique constraints.
+- Foreign keys.
+- Appropriate indexes.
+- Transaction handling.
+- Database initialization.
+- Development seed scripts.
+- Production-safe initialization.
+- Backup and recovery documentation.
+
+Create a normalized relational database architecture.
+
+Avoid unnecessary duplicated information.
+
+Use appropriate database types for:
+
+- UUIDs or consistently generated identifiers.
+- Monetary values using exact decimal types.
+- Dates and timestamps.
+- JSON configuration.
+- Text content.
+- Boolean flags.
+- User permissions.
+- Application statuses.
+
+Store timestamps consistently and display public-facing dates in the Africa/Kampala timezone.
+
+Use UGX as the initial default display currency where monetary values are shown, while making currency configuration extensible.
+
+## 4.2 Database modules
+
+Create appropriate relational entities for:
+
+- Users.
+- Roles.
+- Permissions.
+- User-role assignments.
+- User sessions.
+- Articles.
+- Article revisions.
+- Authors.
+- Categories.
+- Tags.
+- Article tags.
+- Featured stories.
+- Comments.
+- Comment moderation.
+- Jobs.
+- Employers.
+- Candidates.
+- Job applications.
+- Candidate documents.
+- Saved jobs.
+- Job alerts.
+- Advertisers.
+- Advertising packages.
+- Advertising placements.
+- Advertising campaigns.
+- Advertising inquiries.
+- Campaign performance.
+- Contact inquiries.
+- Newsletter subscribers.
+- Newsletter campaigns.
+- Media assets.
+- Website pages.
+- Homepage sections.
+- Website settings.
+- Branding configurations.
+- SEO settings.
+- Notifications.
+- Audit logs.
+- Analytics events.
+- Background jobs.
+- Email delivery records.
+
+Use proper relationships and indexes.
+
+## 4.3 Transactions and data integrity
+
+Any workflow that modifies multiple related records must use appropriate database transactions.
+
+Examples:
+
+- Creating an article with categories, tags and revision history.
+- Publishing or scheduling an article.
+- Creating a job with related employer records.
+- Submitting a job application.
+- Updating application statuses.
+- Creating an advertising campaign.
+- Approving an advertising inquiry.
+- Updating website settings.
+- Assigning users and permissions.
+
+Failed operations must roll back.
+
+Never report successful completion when the underlying database operation fails.
+
+Use a reliable transactional outbox or equivalent background-job approach for notifications that must follow successful database changes.
+
+## 4.4 Migration from the existing prototype
+
+The existing prototype uses the Local Storage key:
+
+`newspro-portal-v1`
+
+It includes records for articles, categories, tags, comments, jobs, applications, employers, candidates, advertisements, campaigns, inquiries, users, roles, subscribers, messages and activities.
+
+Implement a one-time data migration utility.
+
+Requirements:
+
+- Accept an exported NewsPro JSON backup.
+- Validate the imported structure.
+- Preview the records to be imported.
+- Map prototype records to the new PostgreSQL schema.
+- Detect duplicate records.
+- Preserve supported relationships.
+- Provide a migration summary.
+- Report invalid records.
+- Support safe retrying.
+- Provide a backup before import.
+
+Do not automatically import sample demo records into production.
+
+The migration must be explicitly initiated and must not destroy existing information.
+
+# 5. PUBLIC NEWS WEBSITE
+
+Build a professional public-facing NewsPro website.
+
+All content must be loaded from the backend.
+
+The public website must be visually consistent with the supplied reference design.
+
+## 5.1 Homepage
+
+Implement:
+
+- Breaking-news ticker.
+- Featured hero article.
+- Top stories.
+- Latest news.
+- Trending articles.
+- Most-read news.
+- Editor's picks.
+- Featured categories.
+- Jobs spotlight.
+- Featured employers.
+- Advertising placements.
+- Newsletter subscriptions.
+- Popular topics.
+- Partners section.
+- Professional footer.
+
+Homepage sections must be dynamically configurable from the administration dashboard.
+
+Do not hardcode article records in React components.
+
+## 5.2 Article pages
+
+Every article should support:
+
+- Article headline.
+- Slug.
+- Featured image.
+- Image caption.
+- Author.
+- Category.
+- Tags.
+- Publication date.
+- Last updated date.
+- Rich-text body.
+- Social sharing.
+- Reading time.
+- Related articles.
+- Comments where enabled.
+- SEO metadata.
+- Canonical URL.
+- Open Graph metadata.
+
+Support:
+
+- Breaking news.
+- Featured content.
+- Scheduled content.
+- Drafts.
+- Editorial review.
+- Publication.
+- Archiving.
+- Content revisions.
+
+Only appropriately approved and published content should appear publicly.
+
+## 5.3 Search and navigation
+
+Implement efficient search for:
+
+- Articles.
+- Categories.
+- Authors.
+- Tags.
+- Topics.
+- Jobs.
+- Employers.
+
+Implement pagination, filters, sorting and useful search-empty states.
+
+Use PostgreSQL full-text search and suitable indexes where appropriate.
+
+## 5.4 News categories
+
+Create an initial configurable category structure including:
+
+- Breaking News.
+- Uganda News.
+- East African News.
+- African News.
+- World News.
+- Politics and Governance.
+- Business and Economy.
+- Finance and Investment.
+- Technology and Artificial Intelligence.
+- Education and Scholarships.
+- Health and Wellness.
+- Agriculture and Agribusiness.
+- Sports.
+- Entertainment.
+- Lifestyle.
+- Religion and Faith.
+- Travel and Tourism.
+- Startups and Entrepreneurship.
+- Opinion and Analysis.
+- Investigations.
+- Explainers and Special Reports.
+
+Allow administrators to create, edit, reorder, activate and deactivate categories.
+
+Category changes must immediately reflect wherever categories are used.
+
+Do not produce broken or empty category landing pages.
+
+# 6. COMPLETE JOBS AND RECRUITMENT PORTAL
+
+Create a fully functioning recruitment platform.
+
+## 6.1 Public jobs portal
+
+Implement:
+
+- Jobs homepage.
+- Job search.
+- Job categories.
+- Featured jobs.
+- Recent jobs.
+- Employer information.
+- Job details.
+- Employment type.
+- Work location.
+- Salary range where supplied.
+- Application deadline.
+- Application instructions.
+
+Provide filters for:
+
+- Location.
+- Industry.
+- Employment type.
+- Salary range.
+- Employer.
+- Experience level.
+- Date published.
+
+## 6.2 Candidate management
+
+Implement:
+
+- Candidate registration.
+- Candidate login.
+- Secure profiles.
+- Contact information.
+- Educational background.
+- Work experience.
+- Skills.
+- CV/resume uploads.
+- Saved jobs.
+- Application history.
+- Job alerts.
+
+Protect all private candidate information.
+
+## 6.3 Employer management
+
+Implement:
+
+- Employer registration.
+- Company profiles.
+- Company logos.
+- Employer verification.
+- Employer approval.
+- Job posting.
+- Job editing.
+- Job expiration.
+- Application review.
+- Recruitment status updates.
+
+Employers should only access their own records and applications.
+
+## 6.4 Job application workflows
+
+Allow candidates to apply to jobs.
+
+Capture:
+
+- Candidate details.
+- Contact information.
+- CV/resume.
+- Supporting documents where required.
+- Cover letter.
+- Application date.
+- Application status.
+
+Application statuses should support:
+
+- Submitted.
+- Pending review.
+- Reviewed.
+- Shortlisted.
+- Interview.
+- Rejected.
+- Hired.
+- Withdrawn.
+
+Protect application documents using private storage and authenticated access.
+
+Do not serve private CV documents through public URLs.
+
+# 7. PROFESSIONAL NEWS CMS
+
+Build a complete content management system.
+
+Administrators and authorized editors must be able to:
+
+- Create articles.
+- Edit articles.
+- Preview articles.
+- Save drafts.
+- Submit articles for review.
+- Approve articles.
+- Publish articles.
+- Schedule publications.
+- Unpublish articles.
+- Archive articles.
+- Delete articles according to authorization.
+- Restore revisions.
+- Assign authors.
+- Manage categories.
+- Manage tags.
+- Upload images.
+- Manage article metadata.
+- Configure featured stories.
+- Configure breaking news.
+- Manage comments.
+
+Use Tiptap or an equivalent professional rich-text editor.
+
+Support:
+
+- Paragraphs.
+- Headings.
+- Lists.
+- Links.
+- Images.
+- Image captions.
+- Block quotations.
+- Tables.
+- Embeds where safely supported.
+
+Sanitize stored and rendered content to prevent XSS.
+
+Create an article revision system.
+
+Maintain an editorial audit trail showing who created, modified, reviewed and published articles.
+
+# 8. ADMIN DASHBOARD
+
+Build the complete administration dashboard according to the reference screenshot.
+
+It must be the central operational management interface for NewsPro.
+
+## 8.1 Dashboard overview
+
+Display real database-derived information:
+
+- Total articles.
+- Published articles.
+- Draft articles.
+- Scheduled articles.
+- Total job listings.
+- Active jobs.
+- Expired jobs.
+- Registered users.
+- Registered employers.
+- Candidates.
+- Total job applications.
+- Pending applications.
+- Advertising campaigns.
+- Advertising inquiries.
+- Contact inquiries.
+- Newsletter subscribers.
+- Actual website traffic where analytics collection is configured.
+
+Implement:
+
+- Traffic charts.
+- Category performance.
+- Recent articles.
+- Job application statistics.
+- Recent administrative activity.
+- System health.
+- Quick actions.
+
+All figures must be calculated using actual persisted data.
+
+Never use hardcoded numbers to represent real production analytics.
+
+Where demo information is displayed, clearly mark it as demo information.
+
+# 9. ADMINISTRATIVE MODULES
+
+Implement complete and functional administration sections.
+
+### A. News management
+
+- Articles.
+- Categories.
+- Tags.
+- Breaking news.
+- Featured news.
+- Authors.
+- Editorial workflow.
+- Comments.
+- Article revisions.
+
+### B. Jobs management
+
+- Jobs.
+- Job categories.
+- Applications.
+- Employers.
+- Candidates.
+- CV documents.
+- Job alerts.
+- Recruitment reports.
+
+### C. Advertising management
+
+- Advertisers.
+- Advertising packages.
+- Advertising placements.
+- Campaigns.
+- Campaign scheduling.
+- Creative uploads.
+- Campaign approvals.
+- Advertising inquiries.
+- Performance reporting.
+
+### D. Business lead management
+
+- Contact inquiries.
+- Advertising leads.
+- Partnership inquiries.
+- Employer inquiries.
+- Follow-up scheduling.
+- Assigned staff.
+- Internal notes.
+- Inquiry statuses.
+- Conversion tracking.
+
+### E. Media management
+
+- Image uploads.
+- Media library.
+- Image optimization.
+- Captions.
+- Alternative text.
+- File search.
+- File replacement.
+- Secure document management.
+
+### F. Website management
+
+- Homepage builder.
+- Homepage section ordering.
+- Page management.
+- About page.
+- Contact page.
+- Footer management.
+- Navigation management.
+- Advertise With Us page.
+- Legal content pages.
+
+### G. Branding management
+
+Create a centralized branding engine.
+
+Administrators must be able to manage:
+
+- Website name.
+- Logo.
+- Alternative logo.
+- Favicon.
+- Brand colors.
+- Primary color.
+- Secondary color.
+- Accent color.
+- Header colors.
+- Footer colors.
+- Typography.
+- Font families.
+- Light mode.
+- Dark mode.
+- Website layout configuration.
+- Button styles.
+- Card styles.
+- Border radius.
+- Content widths.
+
+Use centralized design tokens and CSS variables.
+
+Persist settings in PostgreSQL.
+
+Branding changes must appear on the public website, not only inside the dashboard.
+
+Include live preview, save, cancel and restore-default functionality.
+
+### H. SEO management
+
+- Website metadata.
+- Article SEO.
+- Category SEO.
+- Job SEO.
+- Social sharing metadata.
+- Canonical URLs.
+- Sitemap configuration.
+- Robots.txt configuration.
+- Image alternative text.
+- Structured data configuration.
+
+### I. User administration
+
+- Users.
+- Roles.
+- Permissions.
+- User activation.
+- User suspension.
+- Session management.
+- Audit records.
+
+### J. Reports and analytics
+
+- Article performance.
+- Category performance.
+- Job performance.
+- Recruitment reports.
+- Advertising campaign reports.
+- Lead reports.
+- Newsletter reports.
+- Traffic analytics.
+- Date-range filters.
+- CSV exports.
+
+# 10. ADVERTISING AND REVENUE GENERATION
+
+Advertising must be treated as a major commercial capability.
+
+Create an end-to-end advertising management system.
+
+## 10.1 Advertise With Us
+
+Create a professional public advertising page.
+
+Show configurable:
+
+- Advertising packages.
+- Banner placements.
+- Homepage promotions.
+- Article advertisements.
+- Sponsored content.
+- Jobs spotlight.
+- Featured employers.
+- Newsletter sponsorships.
+
+Explain the advertising benefits without inventing audience reach or traffic statistics.
+
+## 10.2 Advertiser inquiry form
+
+Capture:
+
+- Business name.
+- Contact person.
+- Email.
+- Telephone.
+- Business type.
+- Advertising objective.
+- Preferred placement.
+- Campaign duration.
+- Estimated budget.
+- Additional information.
+
+Save every inquiry in PostgreSQL.
+
+Send a notification to configured administrators.
+
+## 10.3 Advertising CRM
+
+Create workflows for:
+
+- New inquiry.
+- Contacted.
+- Proposal sent.
+- Negotiating.
+- Approved.
+- Rejected.
+- Active campaign.
+- Completed campaign.
+
+Allow authorized staff to add notes, assign follow-ups and record communication history.
+
+## 10.4 Campaign management
+
+Support:
+
+- Campaign creation.
+- Campaign scheduling.
+- Advertiser association.
+- Campaign creatives.
+- Start and end dates.
+- Placement selection.
+- Campaign status.
+- Impressions.
+- Clicks.
+- CTR calculations.
+- Campaign reports.
+
+Track actual impressions and clicks where instrumentation is enabled.
+
+Do not fabricate campaign performance.
+
+Clearly label sponsored content and advertisements.
+
+# 11. CENTRALIZED CMS AND DYNAMIC HOMEPAGE BUILDER
+
+Create a dynamic content management engine.
+
+Administrators must be able to change homepage sections without editing source code or rebuilding the frontend.
+
+Support:
+
+- Enable and disable sections.
+- Reorder sections.
+- Edit section headings.
+- Select featured articles.
+- Change the number of items.
+- Configure category highlights.
+- Configure job highlights.
+- Manage promotional banners.
+- Manage advertising placements.
+- Preview changes.
+- Publish changes.
+
+Persist homepage configuration in PostgreSQL.
+
+Build a flexible section-based architecture.
+
+New homepage sections should be introduced without unnecessarily rewriting the entire application.
+
+# 12. AUTHENTICATION AND ENTERPRISE RBAC
+
+Implement secure, server-enforced role-based access control.
+
+Support appropriate roles:
+
+- Super Administrator.
+- Administrator.
+- Managing Editor.
+- Editor.
+- Journalist/Author.
+- Jobs Manager.
+- Advertising Manager.
+- Content Moderator.
+- Customer Support.
+- Analyst.
+- Employer.
+- Candidate.
+- Registered Reader.
+
+Implement granular permissions.
+
+Examples:
+
+- article.create
+- article.edit
+- article.publish
+- article.delete
+- category.manage
+- job.create
+- job.approve
+- application.manage
+- employer.manage
+- advertising.manage
+- inquiry.manage
+- branding.manage
+- website.manage
+- users.manage
+- roles.manage
+- analytics.view
+- reports.export
+- settings.manage
+
+Protect every sensitive endpoint.
+
+Frontend visibility is not security.
+
+A user must never gain privileges by manipulating browser state, changing API payloads or modifying a frontend role variable.
+
+Implement:
+
+- Secure registration.
+- Login.
+- Logout.
+- Password hashing.
+- Forgot password.
+- Password reset.
+- Email verification where enabled.
+- Session expiration.
+- Session revocation.
+- Login attempt limits.
+- Optional MFA.
+- Administrative audit logging.
+
+Prefer server-side sessions using secure HttpOnly cookies and PostgreSQL-backed session storage.
+
+Use appropriate CSRF protection and production cookie settings.
+
+Never store session secrets or privileged access tokens in Local Storage.
+
+Never expose public administrator registration.
+
+Create a secure first-administrator bootstrap command.
+
+# 13. BACKEND API ARCHITECTURE
+
+Implement a properly structured Express API.
+
+Use versioned endpoints:
+
+`/api/v1/`
+
+Organize API routes by domain.
+
+Examples:
+
+```text
+/api/v1/auth
+/api/v1/users
+/api/v1/roles
+/api/v1/articles
+/api/v1/categories
+/api/v1/tags
+/api/v1/comments
+/api/v1/jobs
+/api/v1/employers
+/api/v1/candidates
+/api/v1/applications
+/api/v1/advertisers
+/api/v1/campaigns
+/api/v1/advertising-inquiries
+/api/v1/contact-inquiries
+/api/v1/newsletter
+/api/v1/media
+/api/v1/pages
+/api/v1/homepage
+/api/v1/branding
+/api/v1/settings
+/api/v1/analytics
+/api/v1/reports
+/api/v1/notifications
+/api/v1/health
+```
+
+Requirements:
+
+- Typed request and response structures.
+- Server-side validation.
+- Consistent API responses.
+- Consistent error handling.
+- Authorization middleware.
+- Pagination.
+- Search and filtering.
+- Sorting.
+- Request logging.
+- API documentation.
+- Proper HTTP status codes.
+
+Avoid putting business logic directly inside route handlers.
+
+Use appropriate separation between controllers, services, validation and repositories.
+
+# 14. SEO AND SEARCH ENGINE DISCOVERABILITY
+
+NewsPro must be engineered as a serious publishing platform.
+
+SEO must not be an afterthought.
+
+Implement a search-engine-friendly rendering strategy for public pages.
+
+For article, category and job pages, use server-side rendering or reliable prerendering compatible with React 18 and the Express deployment architecture.
+
+Do not rely entirely on client-side rendering for important news and job content.
+
+Implement:
+
+- Unique SEO titles.
+- Meta descriptions.
+- Canonical links.
+- Open Graph metadata.
+- Twitter/social metadata.
+- XML sitemap.
+- News sitemap where applicable.
+- Jobs sitemap.
+- Robots.txt.
+- Article structured data.
+- JobPosting structured data.
+- Breadcrumb structured data.
+- Clean article slugs.
+- Clean job slugs.
+- Internal linking.
+- Related articles.
+- Responsive images.
+- Semantic HTML.
+
+Expired job listings must not continue to be presented as active opportunities.
+
+Only publish structured data representing genuine information visible on the relevant page.
+
+Support Google Search Console and an analytics integration through securely configured credentials.
+
+# 15. PERFORMANCE AND HIGH-TRAFFIC READINESS
+
+Engineer the application for growth.
+
+Implement:
+
+- Optimized production builds.
+- Code splitting.
+- Lazy-loaded routes.
+- Optimized images.
+- Responsive image formats.
+- Image lazy loading.
+- API pagination.
+- Database indexes.
+- Efficient database queries.
+- Caching where appropriate.
+- Compression.
+- Static asset caching.
+- CDN compatibility.
+- Database connection pooling.
+- Background processing.
+- Efficient logging.
+
+Monitor Core Web Vitals:
+
+- Largest Contentful Paint.
+- Interaction to Next Paint.
+- Cumulative Layout Shift.
+
+Create performance reports using actual measurements.
+
+Do not promise unlimited scale or specific traffic capacity without load testing.
+
+Perform realistic load tests and document the tested workload, response times and limitations.
+
+# 16. MEDIA AND SECURE DOCUMENT STORAGE
+
+Implement a proper media architecture.
+
+Support:
+
+- Article featured images.
+- Article inline images.
+- Employer logos.
+- Advertisements.
+- Campaign creatives.
+- Candidate CVs.
+- Supporting documents.
+
+Use a storage abstraction.
+
+Recommended approach:
+
+- Local development storage for development.
+- S3-compatible object storage for production.
+- Public optimized asset delivery for approved public media.
+- Private protected storage for CVs and confidential files.
+
+Use Multer and Sharp where appropriate.
+
+Validate:
+
+- MIME types.
+- Actual file signatures.
+- File extensions.
+- Maximum file size.
+- Image dimensions where appropriate.
+- Upload authorization.
+
+Protect all private documents.
+
+Prevent unauthorized file downloads.
+
+Do not store large binary files directly in PostgreSQL.
+
+# 17. NEWSLETTER AND EMAIL SYSTEM
+
+Implement real email functionality.
+
+Support:
+
+- SMTP configuration.
+- Newsletter subscriptions.
+- Subscription confirmation.
+- Unsubscribe functionality.
+- Job notifications.
+- Application notifications.
+- Account verification.
+- Password resets.
+- Advertiser inquiry notifications.
+- Contact inquiry notifications.
+- Administrative notifications.
+
+Use a reliable background delivery process.
+
+Record email delivery outcomes.
+
+Handle failures and retries appropriately.
+
+Never display an email as successfully sent when the provider has rejected it.
+
+# 18. ANALYTICS AND OPERATIONAL MONITORING
+
+Create a genuine analytics system.
+
+Track appropriate events such as:
+
+- Article views.
+- Article engagement.
+- Job views.
+- Job applications.
+- Newsletter subscriptions.
+- Advertisement impressions.
+- Advertisement clicks.
+- Contact inquiries.
+- Advertising leads.
+
+Apply appropriate privacy and consent controls.
+
+The administration dashboard must display genuine collected analytics.
+
+Do not substitute illustrative values for actual operational measurements.
+
+Implement:
+
+- Traffic trends.
+- Top articles.
+- Popular categories.
+- Job performance.
+- Campaign performance.
+- Lead generation.
+- User registration trends.
+- Application trends.
+
+Create technical monitoring for:
+
+- API health.
+- Database connectivity.
+- Database response times.
+- Background jobs.
+- Email service status.
+- Media storage availability.
+- Application errors.
+
+Health indicators must represent actual monitored services.
+
+# 19. SECURITY HARDENING
+
+Perform a professional security review.
+
+Implement:
+
+- Argon2id password hashing.
+- Backend RBAC.
+- Secure session cookies.
+- CSRF protection.
+- Helmet.
+- Content Security Policy.
+- Rate limiting.
+- Request validation.
+- SQL injection prevention.
+- XSS protection.
+- Secure file uploads.
+- Session invalidation.
+- Secure password reset.
+- Secure secret management.
+- Audit logging.
+- Access control for private documents.
+- Protection against IDOR.
+- Safe error responses.
+- Dependency vulnerability review.
+
+Never expose:
+
+- Database passwords.
+- Session secrets.
+- API credentials.
+- Internal stack traces.
+- Private CVs.
+- Confidential user records.
+- Administrative data.
+
+Use HTTPS in production.
+
+Never commit real environment secrets to Git.
+
+# 20. RESPONSIVE UI, ACCESSIBILITY AND USABILITY
+
+Ensure the entire application is professionally responsive.
+
+Test:
+
+- Large desktop.
+- Standard desktop.
+- Laptop.
+- Tablet.
+- Mobile.
+- Small mobile.
+
+Requirements:
+
+- No horizontal overflow.
+- No broken layouts.
+- No clipped modals.
+- Functional mobile navigation.
+- Accessible form labels.
+- Visible keyboard focus.
+- Appropriate contrast.
+- Semantic HTML.
+- Accessible buttons.
+- Responsive tables.
+- Useful loading skeletons.
+- Clear empty states.
+- Error notifications.
+- Success notifications.
+
+Use Lucide React consistently.
+
+Avoid unnecessary icon styles and random icon substitutions.
+
+Maintain one coherent design system across all public and administrative pages.
+
+# 21. LOCALIZATION AND CONTENT CONFIGURATION
+
+Configure the system for an initial Ugandan audience.
+
+Implement:
+
+- Africa/Kampala timezone.
+- UGX currency formatting.
+- Uganda location support.
+- Employer location fields.
+- Regional and international job locations.
+- International phone number support.
+- Configurable website language.
+- Configurable website contact information.
+
+Do not hardcode contact details, legal publisher information or social profiles.
+
+Make such information editable by authorized administrators.
+
+Clearly distinguish the legal website publisher/operator from the software development company.
+
+Use the following development attribution where appropriate:
+
+"Designed, developed and maintained by Ebeneza Tech Solutions Ltd."
+
+Do not claim Ebeneza Tech Solutions Ltd is the legal publisher or owner of the NewsPro media operation unless that ownership is explicitly confirmed.
+
+# 22. TESTING AND QUALITY ASSURANCE
+
+Implement actual automated testing.
+
+## Unit tests
+
+Test:
+
+- Validation.
+- Business rules.
+- Utility functions.
+- Permission checks.
+- Formatting.
+- Database services.
+
+## Backend integration tests
+
+Test:
+
+- Authentication.
+- Database connectivity.
+- Article CRUD.
+- Publication workflows.
+- Job management.
+- Applications.
+- Advertising inquiries.
+- Campaign management.
+- RBAC.
+- Upload security.
+- Database transactions.
+
+## Frontend tests
+
+Test:
+
+- Public navigation.
+- Admin navigation.
+- Forms.
+- Modal behavior.
+- Tables.
+- Filters.
+- Search.
+- Permissions-driven interface.
+- Branding updates.
+
+## End-to-end tests
+
+Verify the following complete workflows:
+
+1. Administrator logs in securely.
+2. Administrator creates an article.
+3. Article can be saved as a draft.
+4. Article can be submitted for review.
+5. Authorized editor publishes the article.
+6. Published article appears on the public website.
+7. Article category pages work.
+8. Administrator can update branding.
+9. Public website reflects branding changes.
+10. Homepage configuration changes work.
+11. Employer registration works.
+12. Employer can submit a job.
+13. Administrator can approve and publish the job.
+14. Candidate can apply.
+15. Application is saved in PostgreSQL.
+16. Private CV access is correctly protected.
+17. Advertiser can submit an inquiry.
+18. Administrator can manage the inquiry.
+19. Administrator can create a campaign.
+20. Approved campaign appears in the proper placement.
+21. Newsletter subscription works.
+22. Unsubscribe works.
+23. Contact inquiries are saved.
+24. Unauthorized users cannot access administrative APIs.
+25. PostgreSQL transactions roll back after failures.
+26. Application data survives server restarts.
+27. Database migrations complete.
+28. Production build succeeds.
+
+Run automated tests against a dedicated test PostgreSQL database.
+
+# 23. LOCAL DEVELOPMENT AND ENVIRONMENT CONFIGURATION
+
+Create complete development configuration.
+
+Provide:
+
+- `.env.example`
+- PostgreSQL connection configuration.
+- Separate development and production configuration.
+- Secure secret generation instructions.
+- Database migration commands.
+- Database seed commands.
+- Administrator bootstrap command.
+- Frontend startup command.
+- Backend startup command.
+- Production build command.
+
+Example environment configuration:
+
+```env
+NODE_ENV=development
+
+DATABASE_URL=postgresql://USER:PASSWORD@localhost:5432/newspro
+
+SESSION_SECRET=REPLACE_WITH_A_SECURE_RANDOM_SECRET
+
+APP_URL=http://localhost:5173
+API_URL=http://localhost:4000
+
+SMTP_HOST=
+SMTP_PORT=
+SMTP_USER=
+SMTP_PASSWORD=
+SMTP_FROM=
+
+STORAGE_PROVIDER=local
+
+S3_BUCKET=
+S3_REGION=
+S3_ACCESS_KEY=
+S3_SECRET_KEY=
+S3_ENDPOINT=
+```
+
+Adapt the configuration to the implemented architecture.
+
+Never hardcode secrets.
+
+Never commit `.env`.
+
+Inspect the installed PostgreSQL version and test against the actual local installation.
+
+Do not reset or overwrite existing PostgreSQL databases.
+
+Use a dedicated development database and a separate test database.
+
+# 24. DEPLOYMENT AND PRODUCTION INFRASTRUCTURE
+
+Prepare the application for real public hosting.
+
+Implement or document:
+
+- Production frontend build.
+- Express production server.
+- PostgreSQL production connection.
+- Database migrations.
+- Secure administrator bootstrap.
+- HTTPS.
+- Environment management.
+- Reverse proxy configuration.
+- Static asset serving.
+- Object storage.
+- Email integration.
+- Background workers.
+- Database backups.
+- Database restoration.
+- Error monitoring.
+- Structured logs.
+- Health checks.
+- Deployment workflow.
+- Rollback procedure.
+
+Create suitable Docker configuration where useful.
+
+Provide a production-compatible deployment option without forcing unnecessary infrastructure.
+
+Do not assume local development services are suitable for production.
+
+Do not use development credentials in production.
+
+# 25. COMPANY-FIRST PROFESSIONAL README
+
+Rewrite the README professionally.
+
+It must represent NewsPro as a product developed by Ebeneza Tech Solutions Ltd.
+
+The README should include:
+
+- Product introduction.
+- Platform capabilities.
+- News publishing.
+- Jobs portal.
+- Advertising management.
+- Administration dashboard.
+- Technology architecture.
+- Installation.
+- PostgreSQL configuration.
+- Environment setup.
+- Migrations.
+- Administrator bootstrap.
+- Development commands.
+- Testing.
+- Production deployment.
+- Security guidance.
+- Backup and recovery.
+- API documentation.
+- Screenshots or product previews where appropriate.
+
+Company positioning:
+
+**Ebeneza Tech Solutions Ltd**  
+Kampala, Uganda.
+
+Company services:
+
+- Website design and development.
+- Custom software development.
+- Enterprise web applications.
+- Business management systems.
+- Digital transformation.
+- Database architecture.
+- API development.
+- Web and mobile solutions.
+- Maintenance and technical support.
+
+Include project technical contact information:
+
+**Kisakye Paul — Software Developer**
+
+Portfolio:
+https://pauldeveloper73.github.io/Kisakye-Paul-Elite-Portifolio/
+
+Email:
+kisakyepaul73@gmail.com
+
+GitHub:
+https://github.com/pauldeveloper73
+
+WhatsApp:
+https://wa.me/256774185964
+
+Present the company as the primary development brand and the developer as the technical project contact.
+
+Use professional company attribution rather than personal portfolio-style copyright wording.
+
+Do not invent company registration information or contact information that has not been supplied.
+
+# 26. IMPLEMENTATION EXECUTION ORDER
+
+Execute the project in this exact overall sequence, adapting dependencies where necessary.
+
+**PHASE 1 — Repository and design audit**
+
+Inspect the existing NewsPro prototype, reference screenshot, components and functionality.
+
+**PHASE 2 — React migration**
+
+Create the React 18, TypeScript and Tailwind CSS v3 application. Recreate the existing public website and administration interface.
+
+**PHASE 3 — Backend**
+
+Implement Express, TypeScript, REST APIs, validation, business services and error handling.
+
+**PHASE 4 — PostgreSQL**
+
+Implement Prisma, database schema, migrations, indexes, relationships and transaction handling.
+
+**PHASE 5 — Existing data migration**
+
+Implement an explicit and safe importer for existing NewsPro JSON backups.
+
+**PHASE 6 — Authentication and RBAC**
+
+Implement secure login, sessions, roles and backend permissions.
+
+**PHASE 7 — News platform**
+
+Complete CMS, articles, categories, tags, publishing workflows and comments.
+
+**PHASE 8 — Jobs portal**
+
+Complete employers, candidates, job listings, applications and job alerts.
+
+**PHASE 9 — Advertising and CRM**
+
+Complete advertiser inquiries, campaigns, placements, packages and business lead workflows.
+
+**PHASE 10 — Dynamic website management**
+
+Complete branding, homepage builder, media management, SEO and configurable public pages.
+
+**PHASE 11 — Analytics and integrations**
+
+Complete real analytics, SMTP, notifications, monitoring and reporting.
+
+**PHASE 12 — Security and performance**
+
+Harden the entire application and optimize its performance.
+
+**PHASE 13 — Testing**
+
+Run unit, integration, security and end-to-end tests.
+
+**PHASE 14 — Production deployment**
+
+Complete production build, environment configuration, deployment instructions, backup and recovery procedures.
+
+# 27. NON-NEGOTIABLE DEVELOPMENT RULES
+
+1. Do not replace the existing project with an unrelated generic template.
+2. Preserve the NewsPro visual identity.
+3. Do not leave Local Storage as the main data source.
+4. Do not use mock records as real production data.
+5. Do not create decorative buttons.
+6. Do not create non-functional navigation.
+7. Do not hardcode articles or job listings inside frontend components.
+8. Do not expose private candidate information.
+9. Do not bypass backend permissions.
+10. Do not store passwords in plaintext.
+11. Do not place session secrets in frontend code.
+12. Do not fabricate analytics or system health information.
+13. Do not create fake API integrations.
+14. Do not silently swallow exceptions.
+15. Do not disable TypeScript, ESLint or security checks to make builds pass.
+16. Do not unnecessarily rewrite functioning business logic.
+17. Do not destroy existing records.
+18. Do not introduce incompatible dependencies.
+19. Do not claim that PostgreSQL is integrated before testing a real connection.
+20. Do not claim production readiness without completing the acceptance tests.
+21. Do not leave critical application errors unresolved.
+22. Do not rely solely on frontend validation.
+23. Do not expose administrative operations through unprotected endpoints.
+24. Do not use development sample data as production seed data.
+25. Do not claim features work unless they have been tested.
+
+# 28. FINAL PRODUCTION ACCEPTANCE CRITERIA
+
+The application can only receive production sign-off when all applicable requirements below have been implemented and verified.
+
+### Frontend
+
+- React 18 application builds successfully.
+- Tailwind CSS v3 is correctly configured.
+- Public website reproduces the reference design.
+- Admin dashboard works.
+- Responsive layouts work.
+- Navigation works.
+- Forms work.
+- All critical features connect to backend APIs.
+- SEO rendering is implemented.
+- No critical browser errors remain.
+
+### Backend
+
+- Express server starts successfully.
+- API routes are operational.
+- Authentication works.
+- RBAC is enforced server-side.
+- Validation works.
+- Error handling works.
+- Upload security works.
+- Background notifications work where configured.
+
+### Database
+
+- PostgreSQL connection verified.
+- Prisma schema valid.
+- Migrations execute successfully.
+- Relationships and constraints work.
+- Important transactions pass tests.
+- Persistent data survives restarts.
+- Backup and restore procedures are tested.
+
+### Business functionality
+
+- Article publishing works.
+- Categories work.
+- Jobs work.
+- Employer workflows work.
+- Candidate applications work.
+- Advertising inquiries work.
+- Advertising campaigns work.
+- Homepage customization works.
+- Branding changes work.
+- Newsletter works.
+- Contact inquiries work.
+- Reporting uses actual data.
+
+### Security
+
+- No known critical security vulnerabilities.
+- Permissions are enforced.
+- Private documents are protected.
+- Credentials are secure.
+- Rate limiting works.
+- Sessions are secure.
+- Sensitive information is not exposed.
+
+### Production operations
+
+- Production build succeeds.
+- Database deployment procedure works.
+- Deployment configuration exists.
+- HTTPS configuration is documented.
+- Monitoring exists.
+- Backup procedures exist.
+- Restore procedures are tested.
+- Rollback instructions exist.
+
+# 29. REQUIRED FINAL DELIVERY REPORT
+
+At the end, provide a factual engineering report.
+
+Include:
+
+1. New architecture.
+2. Frontend implementation.
+3. Backend implementation.
+4. PostgreSQL database implementation.
+5. Database schema.
+6. Migrations.
+7. Existing data migration.
+8. Authentication and authorization.
+9. Completed modules.
+10. Security improvements.
+11. SEO implementation.
+12. Performance improvements.
+13. Automated test results.
+14. Production build result.
+15. PostgreSQL connection verification.
+16. Deployment instructions.
+17. Backup and recovery instructions.
+18. External credentials still required.
+19. Remaining blockers.
+20. Features that have not yet been implemented or verified.
+
+Provide exact runnable commands.
+
+Clearly distinguish verified functionality from pending infrastructure configuration.
+
+# FINAL EXECUTION INSTRUCTION
+
+Start by inspecting the existing NewsPro repository and reference design.
+
+Then immediately begin implementing the application.
+
+Do not stop at the audit.
+
+Do not stop after generating React components.
+
+Do not stop after creating database schemas.
+
+Do not stop after creating API routes.
+
+Complete the integration between frontend, backend and PostgreSQL.
+
+Implement the business workflows and verify them end to end.
+
+When an external credential, hosting account or infrastructure permission is unavailable, complete everything possible locally and document the remaining requirement.
+
+**The final deliverable must be a real, integrated NewsPro application that can be installed, run, tested, deployed and maintained professionally.**
+
+The engineering objective is not to produce a visually impressive prototype. It is to build a commercially viable digital publishing, recruitment, advertising and business-management platform, developed by Ebeneza Tech Solutions Ltd.
+
+Work systematically, preserve the original design, implement every feature properly and report only what has genuinely been completed and verified.

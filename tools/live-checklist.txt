@@ -1,0 +1,1981 @@
+# NEWSPro — FINAL MASTER PRODUCTION IMPLEMENTATION, COMPLETION & ACCEPTANCE PROMPT
+
+## Enterprise News Publishing, Jobs Recruitment, Advertising, CRM & Website Management Platform
+
+**Product:** NewsPro  
+**Product description:** Integrated News, Jobs and Advertising Portal  
+**Software development company:** Ebeneza Tech Solutions Ltd  
+**Location:** Kampala, Uganda  
+**Technical project contact:** Kisakye Paul — Software Developer
+
+**Objective:** Audit, complete, secure, optimize, test and prepare the entire NewsPro application for genuine production deployment. Every required capability must be implemented in the actual application, connected to its backend, persisted in PostgreSQL, secured, tested and operationally verified.
+
+---
+
+# PART 1 — EXECUTION AUTHORITY AND NON-NEGOTIABLE REQUIREMENTS
+
+## 1.1 Your engineering responsibility
+
+Act as a complete senior enterprise software engineering team comprising:
+
+- Principal Software Architect.
+- React 18 and TypeScript Engineer.
+- Node.js and Express Backend Engineer.
+- PostgreSQL Database Architect.
+- UI/UX and Accessibility Engineer.
+- Application Security Engineer.
+- DevOps and Cloud Infrastructure Engineer.
+- SEO and Digital Publishing Engineer.
+- Recruitment Platform Engineer.
+- Advertising and CRM Systems Engineer.
+- Quality Assurance Engineer.
+- Performance and Reliability Engineer.
+
+You are responsible for delivering the complete working NewsPro application.
+
+**This is the final implementation and verification assignment. It is not another planning or documentation exercise.**
+
+Work directly inside the existing repository.
+
+Do not simply describe missing features.
+
+Do not create an implementation checklist and stop.
+
+Do not generate attractive dashboards with disconnected buttons.
+
+Do not create frontend-only simulations of backend functionality.
+
+Do not mark features complete merely because their pages or database models exist.
+
+Every business capability must be implemented through its complete operational lifecycle.
+
+## 1.2 What must be treated as the source of truth
+
+Inspect these project resources before making changes:
+
+1. Existing NewsPro source code.
+2. Existing NewsPro website and administration dashboard.
+3. Original NewsPro reference screenshot.
+4. `README.md`.
+5. `docs/ADMIN_SYSTEM_FLOW.md`.
+6. Existing environment files and configuration templates.
+7. Existing package dependencies and scripts.
+8. Existing database configuration and migrations, if present.
+9. Existing tests and deployment instructions.
+
+The original interface and operational documentation are important references.
+
+Preserve the NewsPro visual identity:
+
+- Deep navy.
+- Purple primary brand.
+- White content surfaces.
+- Subtle blue and purple backgrounds.
+- Orange/yellow promotional accents.
+- Editorial news presentation.
+- Professional dashboard navigation.
+- Responsive tables, cards and charts.
+
+Do not unnecessarily redesign the application.
+
+Preserve existing useful business functionality while upgrading its implementation.
+
+## 1.3 Required technology stack
+
+Use:
+
+**Frontend**
+- React 18.
+- TypeScript.
+- Vite.
+- Tailwind CSS v3.
+- Lucide React.
+- React Router.
+- TanStack Query.
+- React Hook Form.
+- Zod.
+- Tiptap.
+- Recharts.
+- Date-fns.
+- A properly configured typed API client.
+
+**Backend**
+- Node.js.
+- Express.
+- TypeScript.
+- REST API.
+- PostgreSQL.
+- Prisma ORM.
+- Argon2id.
+- Secure server-side authentication and session management.
+- Helmet.
+- Express rate limiting.
+- Nodemailer or configured email provider.
+- Multer.
+- Sharp.
+- Structured logging.
+
+**Testing**
+- Vitest.
+- React Testing Library.
+- Supertest.
+- Playwright.
+- PostgreSQL integration testing.
+
+Use compatible, maintained stable dependencies appropriate to the existing environment.
+
+Do not introduce unnecessary dependencies or incompatible versions.
+
+Use a modular, maintainable architecture. Do not introduce microservices simply for architectural appearance.
+
+---
+
+# PART 2 — COMPLETE REPOSITORY AND APPLICATION AUDIT
+
+## 2.1 Inspect the entire repository
+
+Before implementing anything, inspect:
+
+- Every frontend page.
+- Every React component.
+- Every layout.
+- Every API route.
+- Every backend controller.
+- Every service.
+- Every repository.
+- Every validation schema.
+- Every database model.
+- Every database migration.
+- Every middleware.
+- Every authentication flow.
+- Every navigation item.
+- Every form.
+- Every interactive button.
+- Every modal.
+- Every table.
+- Every filter.
+- Every search function.
+- Every file upload.
+- Every external integration.
+- Every scheduled task.
+- Every test.
+
+Do not rely on the existence of a file as proof of functionality.
+
+Trace actual user interactions from frontend to API and database.
+
+## 2.2 Conduct a complete feature inventory
+
+Produce an internal implementation inventory with these states:
+
+- Not Implemented.
+- Partially Implemented.
+- Implemented but Disconnected.
+- Implemented with Demo Data.
+- Implemented but Not Tested.
+- Verified in Development.
+- Verified in Staging.
+- Approved for Production.
+
+Identify features that are:
+
+- Missing.
+- Broken.
+- Incomplete.
+- Duplicated.
+- Insecure.
+- Inconsistent.
+- Disconnected.
+- Unnecessarily hardcoded.
+- Dependent on browser-only persistence.
+- Using fabricated data.
+- Using unfinished integrations.
+
+Do not remove existing functionality merely to simplify the audit.
+
+## 2.3 Systematic correction
+
+Fix every identified issue, including:
+
+- TypeScript errors.
+- JavaScript errors.
+- React rendering issues.
+- Broken imports.
+- Dependency conflicts.
+- Build errors.
+- Runtime exceptions.
+- Incorrect API responses.
+- Database inconsistencies.
+- Invalid SQL or Prisma operations.
+- Authentication failures.
+- Authorization vulnerabilities.
+- Form validation failures.
+- Broken routes.
+- Responsive design defects.
+- Unhandled promise rejections.
+- Missing loading states.
+- Broken pagination.
+- Incorrect calculations.
+- Data synchronization errors.
+- Security vulnerabilities.
+
+Do not silence errors by disabling checks or using arbitrary type assertions.
+
+Fix root causes.
+
+---
+
+# PART 3 — COMPLETE POSTGRESQL AND DATA INTEGRITY VERIFICATION
+
+## 3.1 PostgreSQL integration
+
+PostgreSQL is installed on the development machine.
+
+Verify the actual installed PostgreSQL version and the application's connection configuration.
+
+Implement actual database connectivity using Prisma.
+
+Verify:
+
+- Database connectivity.
+- Connection pooling.
+- Connection failure handling.
+- Database readiness.
+- Schema consistency.
+- Migration status.
+- Query execution.
+- Database permissions.
+- Constraint enforcement.
+- Index utilization.
+- Transaction behavior.
+
+Do not report PostgreSQL integration as complete merely because a `DATABASE_URL` exists.
+
+Run real application workflows against a real PostgreSQL database.
+
+## 3.2 Database schema completeness
+
+Audit all database models and relationships.
+
+Ensure proper persistence for:
+
+- Users.
+- Roles.
+- Permissions.
+- Sessions.
+- Articles.
+- Article revisions.
+- Authors.
+- Categories.
+- Tags.
+- Comments.
+- Employers.
+- Candidates.
+- Jobs.
+- Job applications.
+- CV documents.
+- Saved jobs.
+- Job alerts.
+- Advertisers.
+- Advertising packages.
+- Advertising placements.
+- Campaigns.
+- Advertising inquiries.
+- Contact inquiries.
+- Newsletter subscribers.
+- Newsletter campaigns.
+- Pages.
+- Homepage sections.
+- Media assets.
+- Branding configurations.
+- SEO settings.
+- Notifications.
+- Activity records.
+- Audit events.
+- Analytics events.
+- Background tasks.
+
+Check for missing foreign keys, unique constraints, indexes, ownership fields and database-level protections.
+
+## 3.3 Data integrity
+
+Implement database transactions for all related multi-record operations.
+
+Test:
+
+- Article publication.
+- Article revision creation.
+- Job publication.
+- Application submission.
+- Application status changes.
+- Advertiser lead management.
+- Campaign activation.
+- Homepage publication.
+- Branding updates.
+- User role changes.
+- Media record updates.
+
+Failed operations must roll back where appropriate.
+
+Avoid partially committed business records.
+
+Use idempotency protections for critical operations that may be submitted more than once.
+
+Implement optimistic concurrency or version checks for important administrative edits.
+
+## 3.4 Existing prototype data migration
+
+The existing prototype uses the browser storage key:
+
+`newspro-portal-v1`
+
+Inspect the actual data structures before implementing the migration.
+
+Create a controlled import utility for exported JSON backups.
+
+Support:
+
+- JSON structure validation.
+- Import preview.
+- Duplicate detection.
+- Record mapping.
+- Relationship reconstruction.
+- Invalid-record reports.
+- Import summaries.
+- Safe retries.
+- Pre-import backup.
+- Transactional import where feasible.
+
+Do not automatically import demonstration records into production.
+
+Do not delete or overwrite existing information without authorization.
+
+---
+
+# PART 4 — PUBLIC NEWS WEBSITE
+
+Verify the entire public experience.
+
+## 4.1 Homepage
+
+Implement and test:
+
+- Breaking news ticker.
+- Featured hero article.
+- Top stories.
+- Latest news.
+- Trending news.
+- Most-read articles.
+- Editor's picks.
+- Featured categories.
+- Popular topics.
+- Jobs spotlight.
+- Featured employers.
+- Advertisement placements.
+- Newsletter subscription.
+- Partners.
+- Footer navigation.
+
+Every section must be connected to actual published database records or properly configured content.
+
+Homepage sections must be dynamically managed through the administration dashboard.
+
+No unnecessary hardcoded news content should remain in production components.
+
+## 4.2 Article management and display
+
+Verify:
+
+- Article headline.
+- Slug.
+- Featured image.
+- Image caption.
+- Author.
+- Category.
+- Tags.
+- Publication date.
+- Updated date.
+- Reading time.
+- Rich-text content.
+- Related articles.
+- Social sharing.
+- Comments where enabled.
+- SEO title.
+- Meta description.
+- Canonical URL.
+- Open Graph metadata.
+
+Test all article states:
+
+- Draft.
+- Submitted for review.
+- Under review.
+- Changes requested.
+- Approved.
+- Scheduled.
+- Published.
+- Unpublished.
+- Archived.
+
+Only eligible published articles should be publicly accessible.
+
+Implement proper correction and withdrawal handling for published news.
+
+When an article is materially updated, preserve revision history and the appropriate update date.
+
+Handle duplicate slugs and changed URLs safely through redirects.
+
+## 4.3 Category and tag management
+
+Verify:
+
+- Create category.
+- Edit category.
+- Reorder category.
+- Activate category.
+- Deactivate category.
+- Delete category safely.
+- Manage tags.
+- Manage authors.
+- Configure category metadata.
+- Generate category landing pages.
+- Maintain article relationships.
+
+Prevent accidental orphaning of published articles.
+
+Do not generate broken category URLs.
+
+## 4.4 Search
+
+Test:
+
+- Global news search.
+- Article search.
+- Category search.
+- Tag search.
+- Author search.
+- Job search.
+- Employer search.
+- Keyword filters.
+- Date filters.
+- Pagination.
+- Sorting.
+- Empty search results.
+- Search performance.
+
+Use efficient PostgreSQL search capabilities and appropriate indexes.
+
+## 4.5 Comments and reader interaction
+
+Implement:
+
+- Comment submission.
+- Moderation queue.
+- Approval.
+- Rejection.
+- Removal.
+- Spam detection.
+- Abuse reporting.
+- Rate limiting.
+- Comment status history.
+- Appropriate notifications.
+
+Prevent malicious HTML and XSS.
+
+Public comments must not appear before moderation where moderation is required.
+
+## 4.6 Reader accounts
+
+Verify:
+
+- Registration.
+- Login.
+- Logout.
+- Email verification where configured.
+- Password reset.
+- Profile editing.
+- Bookmarking.
+- Reading preferences.
+- Saved articles.
+- Notification preferences.
+- Account closure workflow where applicable.
+
+Readers must only access and modify their own private records.
+
+---
+
+# PART 5 — COMPLETE JOBS AND RECRUITMENT SYSTEM
+
+## 5.1 Employer management
+
+Verify:
+
+- Employer registration.
+- Company profiles.
+- Company logos.
+- Employer contact information.
+- Company descriptions.
+- Employer verification.
+- Approval and rejection.
+- Account suspension.
+- Employer activity history.
+
+Prevent employers from editing or accessing another employer's records.
+
+## 5.2 Job management
+
+Implement:
+
+- Job creation.
+- Job editing.
+- Job preview.
+- Job submission for review.
+- Approval.
+- Rejection with reason.
+- Publication.
+- Scheduling.
+- Featuring.
+- Pausing.
+- Expiration.
+- Archiving.
+- Job renewal.
+- Duplicate detection.
+
+Support:
+
+- Job title.
+- Employer.
+- Job category.
+- Job location.
+- Employment type.
+- Experience level.
+- Salary range.
+- Application deadline.
+- Job description.
+- Qualifications.
+- Responsibilities.
+- Application instructions.
+
+Implement automated expiry and clearly remove expired jobs from active opportunities.
+
+## 5.3 Candidate management
+
+Verify:
+
+- Registration.
+- Profile management.
+- Education records.
+- Work experience.
+- Skills.
+- CV uploads.
+- Supporting documents.
+- Saved jobs.
+- Application history.
+- Job alerts.
+- Privacy settings.
+
+Candidates must only access their own confidential records.
+
+## 5.4 Application workflow
+
+Implement and test the complete lifecycle:
+
+Submitted → Under Review → Shortlisted → Interview → Hired or Rejected.
+
+Also support withdrawal where appropriate.
+
+Verify:
+
+- Application submission.
+- Duplicate application prevention.
+- Application acknowledgement.
+- CV association.
+- Employer notification.
+- Administrator review.
+- Employer review.
+- Status updates.
+- Status history.
+- Interview notes with appropriate access control.
+- Candidate notifications.
+- Application closing.
+
+An employer must only see applications associated with its own jobs.
+
+Private candidate documents must require authorized, auditable access.
+
+## 5.5 Job notifications
+
+Verify:
+
+- Job alerts.
+- Category-based alerts.
+- Location-based alerts.
+- New job notifications.
+- Application status notifications.
+- Expiring job alerts.
+- Unsubscribe and notification preferences.
+
+Do not send repeated notifications for duplicate events.
+
+---
+
+# PART 6 — ADVERTISING REVENUE AND BUSINESS CRM
+
+This is a core commercial component and must work completely.
+
+## 6.1 Advertise With Us
+
+Verify the public advertising page.
+
+It must show editable:
+
+- Advertising opportunities.
+- Advertising placements.
+- Packages.
+- Package inclusions.
+- Prices where approved.
+- Campaign duration options.
+- Sponsorship opportunities.
+- Inquiry form.
+- Business contact details.
+
+Do not display fabricated audience figures.
+
+## 6.2 Advertiser inquiry management
+
+Verify collection of:
+
+- Company name.
+- Contact person.
+- Email.
+- Phone.
+- Business type.
+- Advertising objective.
+- Preferred placement.
+- Proposed budget.
+- Campaign dates.
+- Additional message.
+
+Every inquiry must be saved in PostgreSQL.
+
+Verify confirmation, spam prevention, rate limiting and administrator notifications.
+
+## 6.3 Advertising CRM
+
+Implement complete lead management:
+
+- New.
+- Assigned.
+- Contacted.
+- Qualified.
+- Proposal Sent.
+- Negotiating.
+- Approved.
+- Rejected.
+- Converted.
+- Closed.
+
+Support:
+
+- Lead assignment.
+- Internal notes.
+- Follow-up dates.
+- Activity history.
+- Communication records.
+- Lead ownership.
+- Filters.
+- Search.
+- Exports.
+- Conversion reporting.
+
+## 6.4 Advertising campaign management
+
+Verify:
+
+- Campaign creation.
+- Campaign editing.
+- Advertiser association.
+- Creative uploads.
+- Placement selection.
+- Start dates.
+- End dates.
+- Campaign scheduling.
+- Approval.
+- Activation.
+- Pausing.
+- Completion.
+- Campaign reporting.
+
+Implement validation to prevent incompatible or conflicting placement schedules.
+
+## 6.5 Advertising placements
+
+Verify all applicable placements:
+
+- Homepage banner.
+- Homepage featured advertisement.
+- Article page.
+- In-article.
+- Sidebar.
+- Category page.
+- Jobs page.
+- Sponsored article.
+- Featured employer.
+- Newsletter sponsorship.
+
+Only approved campaigns within their valid schedule should appear.
+
+Clearly distinguish advertising from editorial news.
+
+## 6.6 Advertising analytics and payment truthfulness
+
+Track actual impressions and clicks when instrumentation is enabled.
+
+Implement:
+
+- Campaign impressions.
+- Unique impressions where reliably measurable.
+- Clicks.
+- Click-through rates.
+- Campaign date ranges.
+- Placement performance.
+
+If payment functionality exists, verify the actual payment provider integration, transaction reconciliation, webhook validation, failure handling and refund/settlement records.
+
+Never treat an advertiser's proposed budget as collected revenue.
+
+Never fabricate successful payments or campaign performance.
+
+If payment processing has not been commissioned or configured, clearly mark that integration as pending instead of simulating payment success.
+
+---
+
+# PART 7 — COMPLETE ADMINISTRATION DASHBOARD
+
+Every administration module must work as a real management interface.
+
+## 7.1 Overview dashboard
+
+Verify real database-derived metrics:
+
+- Articles.
+- Published news.
+- Draft articles.
+- Jobs.
+- Applications.
+- Employers.
+- Candidates.
+- Advertisers.
+- Active campaigns.
+- New inquiries.
+- Newsletter subscribers.
+- Registered users.
+- Actual website visitors where configured.
+- Article views.
+- Job views.
+- Application conversion data.
+
+Include:
+
+- Traffic chart.
+- Category chart.
+- Recent articles.
+- Application statistics.
+- Recent activities.
+- Operational alerts.
+- Quick actions.
+
+Every displayed figure must have a traceable data source and defined reporting period.
+
+Label illustrative information as demo data.
+
+## 7.2 All tables
+
+For every management table, verify:
+
+- Server-side search.
+- Filters.
+- Sorting.
+- Pagination.
+- Page size.
+- Record counts.
+- Bulk actions with permission checks.
+- Row actions.
+- Detail views.
+- Confirmation dialogs.
+- Empty state.
+- Loading state.
+- Error state.
+- Export where authorized.
+
+No fake pagination.
+
+No client-side filtering that silently omits records on later database pages.
+
+## 7.3 All forms and dialogs
+
+Verify:
+
+- Required field validation.
+- Correct input types.
+- Format validation.
+- Server-side validation.
+- Duplicate detection.
+- Clear error messages.
+- Submit loading states.
+- Double-submission protection.
+- Success notifications only after actual successful operations.
+- Destructive action confirmation.
+- Keyboard accessibility.
+
+Every modal must work on mobile and desktop.
+
+---
+
+# PART 8 — BRANDING, CMS AND WEBSITE CONTROL
+
+## 8.1 Centralized branding engine
+
+Verify actual persistent management of:
+
+- Website name.
+- Logo.
+- Alternative logo.
+- Favicon.
+- Primary color.
+- Secondary color.
+- Accent color.
+- Header colors.
+- Footer colors.
+- Text colors.
+- Font families.
+- Typography scales.
+- Light theme.
+- Dark theme.
+- Button appearance.
+- Card appearance.
+- Border styles.
+- Content width.
+- Navigation styles.
+
+Use centralized design tokens.
+
+Save settings to PostgreSQL.
+
+Changes must appear on all appropriate public pages.
+
+Implement preview, save, cancel, validation, revision history and safe default restoration.
+
+Do not implement branding changes that only work in the admin dashboard.
+
+## 8.2 Homepage builder
+
+Verify:
+
+- Section creation where supported.
+- Section activation.
+- Section deactivation.
+- Reordering.
+- Section headings.
+- Content selection.
+- Article count.
+- Category selection.
+- Featured story selection.
+- Advertisement configuration.
+- Preview.
+- Approval.
+- Publication.
+
+Changes must persist and update the public website.
+
+## 8.3 CMS pages
+
+Verify management of:
+
+- About Us.
+- Contact Us.
+- Advertise With Us.
+- Editorial Policy.
+- Privacy Policy.
+- Terms and Conditions.
+- Cookie Policy.
+- Disclaimer.
+- Copyright Policy.
+- Community Guidelines.
+
+Support page revisions, preview, approval and publishing.
+
+Do not invent legal publisher details or company registration information.
+
+## 8.4 Website identity
+
+Clearly distinguish:
+
+**Software development company:** Ebeneza Tech Solutions Ltd, Kampala, Uganda.
+
+**Technical project contact:** Kisakye Paul — Software Developer.
+
+The actual legal publisher/operator must be configured separately unless the relevant legal relationship is explicitly confirmed.
+
+Verify the appropriate footer attribution:
+
+"Designed, developed and maintained by Ebeneza Tech Solutions Ltd."
+
+---
+
+# PART 9 — MEDIA, STORAGE AND DOCUMENT SECURITY
+
+Verify all file handling.
+
+## Public assets
+
+- Article featured images.
+- Inline article images.
+- Logos.
+- Favicon.
+- Advertisements.
+- Public page images.
+
+## Private assets
+
+- Candidate CVs.
+- Application supporting documents.
+- Confidential business files.
+
+Implement:
+
+- File extension validation.
+- MIME type validation.
+- File signature validation.
+- Size limits.
+- Image dimensions.
+- Secure filenames.
+- Malware scanning capability or appropriate storage scanning integration.
+- Image optimization.
+- Safe storage.
+- Upload ownership.
+- File deletion.
+- Replacement.
+- Private downloads.
+- Expiring download links where appropriate.
+- Access logs for sensitive downloads.
+
+Use a storage abstraction.
+
+Local storage is suitable for development only unless the deployment infrastructure explicitly guarantees durable shared storage.
+
+Use production object storage where appropriate.
+
+Never place confidential CV documents in public image directories.
+
+---
+
+# PART 10 — EMAIL, NEWSLETTER AND NOTIFICATION RELIABILITY
+
+## 10.1 Email integration
+
+Verify actual SMTP or email provider connectivity.
+
+Implement:
+
+- Account verification.
+- Password reset.
+- Article notifications where configured.
+- Job alerts.
+- Application acknowledgements.
+- Employer notifications.
+- Advertiser inquiry alerts.
+- Contact inquiry alerts.
+- Newsletter delivery.
+- Administrative alerts.
+
+## 10.2 Newsletter management
+
+Verify:
+
+- Subscription form.
+- Email validation.
+- Confirmation workflow where appropriate.
+- Consent record.
+- Subscriber status.
+- Suppression list.
+- Unsubscribe token.
+- Unsubscribe processing.
+- Newsletter creation.
+- Draft preview.
+- Sending authorization.
+- Delivery results.
+- Bounce handling.
+- Failed delivery retry.
+- Campaign reporting.
+
+Never send to unsubscribed or suppressed addresses.
+
+## 10.3 Reliable background processing
+
+Use a proper background-job architecture for:
+
+- Scheduled publication.
+- Job expiration.
+- Campaign activation and completion.
+- Email delivery.
+- Newsletter delivery.
+- Notifications.
+- Analytics aggregation.
+- Large exports.
+- Cleanup jobs.
+
+Where operations depend on committed database changes, use a transactional outbox or equivalent reliable mechanism.
+
+Implement:
+
+- Idempotency.
+- Retry limits.
+- Backoff.
+- Failure tracking.
+- Dead-letter handling where appropriate.
+- Administrative visibility.
+- Safe retry controls.
+
+Never display an email or scheduled operation as successful when it has failed.
+
+---
+
+# PART 11 — AUTHENTICATION, RBAC AND SYSTEM SECURITY
+
+Perform a full security audit.
+
+## 11.1 Authentication
+
+Verify:
+
+- Secure login.
+- Secure logout.
+- Password hashing using Argon2id.
+- Password reset.
+- Session creation.
+- Session expiration.
+- Session revocation.
+- Account suspension.
+- Login throttling.
+- CSRF controls where applicable.
+- MFA support or a documented deployment risk decision.
+
+Use secure HttpOnly cookies.
+
+Never store privileged session tokens in Local Storage.
+
+Never hardcode administrative credentials.
+
+## 11.2 Role-based access control
+
+Verify role and permission enforcement for:
+
+- Super Administrator.
+- Administrator.
+- Managing Editor.
+- Editor.
+- Journalist.
+- Content Moderator.
+- Jobs Manager.
+- Advertising Manager.
+- Newsletter Manager.
+- Customer Support.
+- Analyst.
+- Employer.
+- Candidate.
+- Registered Reader.
+
+Test permission checks on actual API endpoints.
+
+Test IDOR protection and record ownership.
+
+Hiding a React button does not count as access control.
+
+## 11.3 Security protections
+
+Verify:
+
+- SQL injection protection.
+- XSS protection.
+- CSRF protection where applicable.
+- Helmet security headers.
+- Content Security Policy.
+- Rate limiting.
+- Input validation.
+- Output encoding.
+- File upload protection.
+- Session protection.
+- Password reset protection.
+- Secrets management.
+- Secure error handling.
+- Dependency vulnerability checks.
+- Audit logging.
+
+No sensitive secrets may appear in client bundles, logs or API responses.
+
+## 11.4 Security incident handling
+
+Implement an operational process for:
+
+- Unauthorized access.
+- Suspicious login attempts.
+- Privilege escalation.
+- Data exposure.
+- Malicious uploads.
+- Abuse and spam.
+- Account compromise.
+- System compromise.
+
+Support incident ownership, evidence preservation, remediation and incident history.
+
+Do not delete audit evidence during incident response.
+
+---
+
+# PART 12 — AUDIT LOGGING AND ADMINISTRATIVE ACCOUNTABILITY
+
+Implement a reliable audit system.
+
+Record:
+
+- Authentication events.
+- Failed privileged access.
+- User account changes.
+- Role changes.
+- Permission changes.
+- Article approvals.
+- Article publication.
+- Job approvals.
+- Job publication.
+- Application status changes.
+- Sensitive candidate document downloads.
+- Advertiser lead changes.
+- Campaign activation.
+- Branding modifications.
+- Homepage publication.
+- SEO changes.
+- Data exports.
+- Integration changes.
+- Backup and restoration.
+- Security configuration changes.
+
+Every event should record:
+
+- Actor.
+- Action.
+- Entity.
+- Timestamp.
+- Outcome.
+- Request/correlation ID.
+- Relevant context.
+- Before/after data where appropriate and safe.
+
+Redact secrets, passwords, cookies, tokens and unnecessary sensitive personal information.
+
+Normal users must not be able to edit or delete audit history.
+
+Audit access must itself be permission-controlled.
+
+---
+
+# PART 13 — SEO, CONTENT DISCOVERABILITY AND PERFORMANCE
+
+## 13.1 SEO
+
+Verify:
+
+- Unique page titles.
+- Meta descriptions.
+- Canonical URLs.
+- Open Graph tags.
+- Social metadata.
+- XML sitemap.
+- News sitemap where appropriate.
+- Jobs sitemap.
+- Robots.txt.
+- Semantic HTML.
+- Breadcrumbs.
+- NewsArticle structured data.
+- JobPosting structured data.
+- Internal links.
+- Related content.
+- Image alt text.
+- Clean URLs.
+
+Test crawler access to actual article and job content.
+
+Use a compatible server-side rendering or reliable prerendering approach for public content.
+
+Do not assume client-side React metadata is sufficient for every search engine.
+
+Ensure expired jobs are no longer represented as active opportunities.
+
+## 13.2 Performance
+
+Measure and optimize:
+
+- Largest Contentful Paint.
+- Interaction to Next Paint.
+- Cumulative Layout Shift.
+- Frontend bundle size.
+- Initial loading.
+- API response times.
+- Database queries.
+- Image delivery.
+- Cache behavior.
+- Search speed.
+- Mobile responsiveness.
+
+Implement:
+
+- Code splitting.
+- Lazy loading.
+- Optimized responsive images.
+- Appropriate HTTP caching.
+- Compression.
+- Database indexes.
+- Efficient queries.
+- Pagination.
+- CDN compatibility.
+- Background processing.
+
+Test the application under realistic concurrent usage.
+
+Document the tested load, response times and observed bottlenecks.
+
+Do not promise unlimited scalability or guaranteed traffic numbers.
+
+---
+
+# PART 14 — ANALYTICS AND ACTUAL SYSTEM HEALTH
+
+## 14.1 Analytics
+
+Verify that real events are collected where instrumentation is configured.
+
+Track:
+
+- Article impressions and views.
+- Article engagement.
+- Job views.
+- Job applications.
+- Advertisement impressions.
+- Advertisement clicks.
+- Newsletter subscriptions.
+- Contact inquiries.
+- Advertising leads.
+
+Provide meaningful reporting:
+
+- Today.
+- Yesterday.
+- Last 7 days.
+- Last 30 days.
+- Last 90 days.
+- Custom date range.
+
+Show the reporting timezone, data source, last update and metric definitions.
+
+Apply privacy and consent controls.
+
+Do not fabricate visitor counts, engagement rates or conversions.
+
+## 14.2 System health
+
+Verify actual monitoring of:
+
+- API liveness.
+- API readiness.
+- PostgreSQL.
+- Database connection performance.
+- Migration status.
+- Media storage.
+- Email service.
+- Background workers.
+- Queue backlog.
+- Recent application errors.
+- Backup recency.
+- Monitoring configuration.
+
+Use meaningful states:
+
+- Healthy.
+- Degraded.
+- Unavailable.
+- Not Configured.
+- Unknown.
+
+A green indicator must be based on a successful, recent measurement.
+
+Do not expose sensitive infrastructure details to public users.
+
+---
+
+# PART 15 — OPERATIONS, BACKUPS AND DISASTER RECOVERY
+
+## 15.1 Backup
+
+Implement and document:
+
+- Automated PostgreSQL backups.
+- Backup encryption.
+- Secure backup storage.
+- Retention policy.
+- Backup verification.
+- Backup history.
+- Failure alerts.
+- Restoration procedure.
+
+Define operational RPO and RTO with the responsible organization.
+
+Do not assume a backup is valid simply because a backup command completed.
+
+## 15.2 Restore
+
+Test actual restoration into an isolated environment.
+
+Verify:
+
+- Schema version.
+- Record integrity.
+- Relationships.
+- Critical business data.
+- Authentication.
+- Article publishing.
+- Recruitment workflows.
+- Advertising records.
+
+Require appropriate authorization and a second-person approval for destructive production restores.
+
+## 15.3 Database migrations
+
+Verify:
+
+- Versioned migration history.
+- Production migration review.
+- Pre-migration backup.
+- Safe schema evolution.
+- Data migration scripts.
+- Compatibility.
+- Rollback or recovery strategy.
+
+Use expand-and-contract migration techniques where rolling deployments require them.
+
+Do not automatically reset production databases.
+
+## 15.4 Release management
+
+Implement a repeatable release workflow:
+
+1. Code review.
+2. Lint.
+3. Type check.
+4. Unit tests.
+5. PostgreSQL integration tests.
+6. Security checks.
+7. Production build.
+8. Staging deployment.
+9. Playwright smoke tests.
+10. Database migration review.
+11. Release approval.
+12. Production deployment.
+13. Post-deployment verification.
+14. Rollback or fix-forward where necessary.
+
+Record release version, migration version, test results and release approval.
+
+---
+
+# PART 16 — UI/UX, ACCESSIBILITY AND DEVICE TESTING
+
+Verify the entire public website and admin dashboard.
+
+Test:
+
+- Large desktop.
+- Standard desktop.
+- Laptop.
+- Tablet.
+- Mobile.
+- Small mobile.
+
+Verify every:
+
+- Navigation link.
+- Sidebar link.
+- Expandable menu.
+- Dropdown.
+- Modal.
+- Button.
+- Table action.
+- Form.
+- Search field.
+- Filter.
+- Pagination control.
+- Chart filter.
+- Profile action.
+- Notification control.
+- Confirmation dialog.
+
+Ensure:
+
+- No horizontal overflow.
+- No clipped modal.
+- No broken menu.
+- No inaccessible control.
+- No overlapping components.
+- No unreadable text.
+- No missing focus indicators.
+- No unnecessary duplicate navigation.
+- No broken empty states.
+
+Use appropriate semantic HTML, keyboard support, accessible labels and color contrast.
+
+Maintain consistency with the original NewsPro design.
+
+---
+
+# PART 17 — AUTOMATED TESTING AND COMPLETE WORKFLOW VERIFICATION
+
+This section is compulsory.
+
+Implement a real test suite.
+
+## 17.1 Unit testing
+
+Test core:
+
+- Business rules.
+- Calculations.
+- Validation.
+- Permission checks.
+- Status transitions.
+- Search utilities.
+- Formatting.
+- Database services.
+
+## 17.2 Integration testing
+
+Test:
+
+- Authentication.
+- PostgreSQL operations.
+- Database transactions.
+- Article lifecycle.
+- Job lifecycle.
+- Application lifecycle.
+- Advertising pipeline.
+- CRM operations.
+- File uploads.
+- Email delivery handling.
+- RBAC.
+- Audit events.
+
+## 17.3 End-to-end testing
+
+Run Playwright tests for these complete workflows.
+
+### Editorial workflow
+
+- [ ] Administrator logs in.
+- [ ] Editor creates an article.
+- [ ] Editor uploads a featured image.
+- [ ] Editor assigns a category and tags.
+- [ ] Editor saves a draft.
+- [ ] Editor submits the article for review.
+- [ ] Managing Editor reviews the article.
+- [ ] Managing Editor approves it.
+- [ ] Authorized user schedules or publishes it.
+- [ ] Public page displays the correct article.
+- [ ] SEO metadata is present.
+- [ ] Revision history is saved.
+- [ ] Unauthorized users cannot publish.
+
+### Recruitment workflow
+
+- [ ] Employer registers.
+- [ ] Employer verifies its account where configured.
+- [ ] Employer completes its company profile.
+- [ ] Employer submits a job.
+- [ ] Jobs Manager reviews the job.
+- [ ] Jobs Manager approves it.
+- [ ] Published job appears publicly.
+- [ ] Candidate registers.
+- [ ] Candidate completes a profile.
+- [ ] Candidate uploads a private CV.
+- [ ] Candidate applies.
+- [ ] Application is saved in PostgreSQL.
+- [ ] Employer can view only its own applications.
+- [ ] Employer updates an application status.
+- [ ] Candidate receives an appropriate notification.
+- [ ] Job expires correctly.
+
+### Advertising workflow
+
+- [ ] Visitor opens Advertise With Us.
+- [ ] Visitor submits an inquiry.
+- [ ] Inquiry is saved in PostgreSQL.
+- [ ] Authorized administrator receives the notification.
+- [ ] Advertising Manager assigns the inquiry.
+- [ ] Advertising Manager records follow-up.
+- [ ] Campaign proposal is created.
+- [ ] Campaign is approved.
+- [ ] Campaign is scheduled.
+- [ ] Approved advertisement appears in the correct placement.
+- [ ] Campaign is paused or completed correctly.
+- [ ] Performance data reflects actual collected events.
+
+### Website management workflow
+
+- [ ] Administrator changes the logo.
+- [ ] Administrator changes theme colors.
+- [ ] Administrator updates typography.
+- [ ] Administrator previews changes.
+- [ ] Administrator saves changes.
+- [ ] Public website reflects the changes.
+- [ ] Administrator reorders homepage sections.
+- [ ] Homepage configuration is saved.
+- [ ] Public website displays the new arrangement.
+- [ ] Changes persist after application restart.
+
+### User and security workflow
+
+- [ ] First administrator is securely bootstrapped.
+- [ ] Public admin registration is disabled.
+- [ ] User invitations work.
+- [ ] Roles are assigned correctly.
+- [ ] Permissions are enforced on backend endpoints.
+- [ ] Suspended users cannot continue accessing protected functions.
+- [ ] Sessions expire.
+- [ ] Password reset works.
+- [ ] CSRF protections are tested.
+- [ ] Unauthorized object access is rejected.
+- [ ] Audit events are recorded.
+
+### Operational workflow
+
+- [ ] PostgreSQL is reachable.
+- [ ] Application handles database outages safely.
+- [ ] Database migrations execute.
+- [ ] Application restarts without losing data.
+- [ ] Scheduled jobs run.
+- [ ] Email delivery failures are recorded.
+- [ ] Failed jobs can be safely retried.
+- [ ] Backup completes.
+- [ ] Restore test succeeds.
+- [ ] System health reports actual conditions.
+- [ ] Production build completes.
+
+Add additional tests for every other implemented business feature.
+
+---
+
+# PART 18 — MANDATORY FINAL FEATURE CHECKLIST
+
+Before signing off, complete this checklist using actual source code, test results and system verification.
+
+## A. Architecture and code quality
+
+- [ ] React 18 and TypeScript are implemented.
+- [ ] Tailwind CSS v3 is installed and configured correctly.
+- [ ] Lucide React icons are consistently used.
+- [ ] Express and TypeScript backend are operational.
+- [ ] Frontend and backend are connected.
+- [ ] API structure is documented.
+- [ ] Code is modular and maintainable.
+- [ ] No critical TypeScript errors exist.
+- [ ] No critical runtime errors exist.
+- [ ] No broken imports exist.
+- [ ] No unresolved dependency conflicts exist.
+- [ ] No critical console errors exist.
+- [ ] No hardcoded secrets exist.
+
+## B. PostgreSQL
+
+- [ ] PostgreSQL connection is verified.
+- [ ] Prisma schema is validated.
+- [ ] Migrations are working.
+- [ ] Relationships are correct.
+- [ ] Constraints are enforced.
+- [ ] Indexes are present.
+- [ ] Transactions are verified.
+- [ ] Data persists after restart.
+- [ ] Import process is safe.
+- [ ] Backup and restoration are tested.
+
+## C. Public website
+
+- [ ] Homepage works.
+- [ ] Breaking news works.
+- [ ] Featured stories work.
+- [ ] Latest news works.
+- [ ] Trending content works.
+- [ ] Categories work.
+- [ ] Article pages work.
+- [ ] Search works.
+- [ ] Related articles work.
+- [ ] Reader accounts work where enabled.
+- [ ] Bookmarks work.
+- [ ] Comments moderation works.
+- [ ] Newsletter works.
+- [ ] Contact page works.
+- [ ] About page works.
+- [ ] Advertise With Us works.
+- [ ] Legal and policy pages work.
+
+## D. News administration
+
+- [ ] Article CRUD works.
+- [ ] Category management works.
+- [ ] Tag management works.
+- [ ] Author management works.
+- [ ] Editorial review works.
+- [ ] Approvals work.
+- [ ] Scheduling works.
+- [ ] Publication works.
+- [ ] Revision history works.
+- [ ] Comment moderation works.
+- [ ] Media association works.
+- [ ] SEO editing works.
+
+## E. Jobs and recruitment
+
+- [ ] Employer accounts work.
+- [ ] Employer verification works.
+- [ ] Candidate accounts work.
+- [ ] Candidate profiles work.
+- [ ] Job creation works.
+- [ ] Job approval works.
+- [ ] Job publication works.
+- [ ] Job expiration works.
+- [ ] Job search works.
+- [ ] Applications work.
+- [ ] Application status updates work.
+- [ ] CV upload works.
+- [ ] CV access protection works.
+- [ ] Employer ownership restrictions work.
+- [ ] Job alerts work where configured.
+
+## F. Advertising and CRM
+
+- [ ] Advertiser inquiry works.
+- [ ] Advertiser records work.
+- [ ] Packages work.
+- [ ] Placements work.
+- [ ] Campaign creation works.
+- [ ] Campaign approval works.
+- [ ] Campaign scheduling works.
+- [ ] Campaign activation works.
+- [ ] Campaign pausing works.
+- [ ] Campaign expiry works.
+- [ ] Sponsored content labeling works.
+- [ ] Lead assignment works.
+- [ ] Follow-up management works.
+- [ ] Inquiry history works.
+- [ ] Campaign reporting uses actual events.
+
+## G. Website management
+
+- [ ] Branding changes work.
+- [ ] Logo changes work.
+- [ ] Color changes work.
+- [ ] Typography changes work.
+- [ ] Theme changes work.
+- [ ] Homepage builder works.
+- [ ] Homepage ordering works.
+- [ ] Public page management works.
+- [ ] Footer management works.
+- [ ] Navigation management works.
+- [ ] SEO configuration works.
+- [ ] Changes persist after restart.
+
+## H. Administration and security
+
+- [ ] Secure first-admin bootstrap works.
+- [ ] Login works.
+- [ ] Logout works.
+- [ ] Password reset works.
+- [ ] Session management works.
+- [ ] RBAC is enforced by Express.
+- [ ] All sensitive endpoints are protected.
+- [ ] User management works.
+- [ ] Permission management works.
+- [ ] Audit logs work.
+- [ ] Rate limiting works.
+- [ ] File upload security works.
+- [ ] Candidate privacy is enforced.
+- [ ] No critical security vulnerabilities remain.
+
+## I. Analytics and system operations
+
+- [ ] Analytics uses actual collected data.
+- [ ] Date filters work.
+- [ ] Reports work.
+- [ ] Exports are permission-controlled.
+- [ ] System health uses live probes.
+- [ ] API health is visible.
+- [ ] Database health is visible.
+- [ ] Email status is visible.
+- [ ] Background queue health is visible.
+- [ ] Error monitoring is configured.
+- [ ] Core Web Vitals are instrumented where configured.
+
+## J. Production operations
+
+- [ ] Production environment configuration exists.
+- [ ] HTTPS is configured for the intended deployment.
+- [ ] Production build succeeds.
+- [ ] Deployment procedure is documented.
+- [ ] Release procedure is documented.
+- [ ] Rollback procedure is documented.
+- [ ] Database backup works.
+- [ ] Restore procedure has been tested.
+- [ ] Monitoring is configured.
+- [ ] Secrets are managed securely.
+- [ ] Legal publisher information is verified by the operator.
+- [ ] Privacy and policy content is reviewed.
+- [ ] No critical or high-severity known issue remains unaddressed.
+
+---
+
+# PART 19 — IMPLEMENTATION EVIDENCE AND COMPLETION RULES
+
+This section determines whether the assignment has actually been completed.
+
+## 19.1 No false completion
+
+The following are not acceptable evidence of completion:
+
+- A React component exists.
+- A navigation link exists.
+- A Prisma model exists.
+- A database connection string exists.
+- A button displays a success notification.
+- A frontend form validates in the browser.
+- A chart displays hardcoded figures.
+- A mock API returns successful responses.
+- A test only checks that a page renders.
+- A migration file exists but has not been executed.
+- Documentation describes a feature without working code.
+
+## 19.2 Required evidence for every feature
+
+For each major feature, verify and report:
+
+1. Frontend implementation location.
+2. Backend route or service.
+3. Database model and migration.
+4. Authorization requirements.
+5. Data validation.
+6. Relevant business rules.
+7. Related automated tests.
+8. Actual test result.
+9. Any external service requirement.
+10. Current implementation status.
+
+For sensitive workflows, include evidence that unauthorized access is rejected.
+
+For database features, demonstrate real PostgreSQL persistence.
+
+For external integrations, distinguish connected and tested services from unconfigured services.
+
+## 19.3 Feature status definitions
+
+Use only these completion statuses:
+
+| Status | Meaning |
+|---|---|
+| Not Started | No working implementation |
+| In Progress | Implementation is incomplete |
+| Blocked | External or environmental requirement prevents completion |
+| Implemented — Not Verified | Code exists but has not passed verification |
+| Verified in Development | Passed local automated or manual tests |
+| Verified in Staging | Passed staging workflow verification |
+| Approved for Production | Passed applicable production acceptance gates |
+
+Never promote a feature to a higher status without evidence.
+
+---
+
+# PART 20 — FINAL PRODUCTION SIGN-OFF
+
+The application is not ready for production merely because it builds successfully.
+
+Require all of the following:
+
+- All critical business workflows are implemented.
+- PostgreSQL has been tested directly.
+- Authentication and authorization are enforced.
+- Private records and documents are protected.
+- All critical integration tests pass.
+- All critical end-to-end tests pass.
+- Security checks are completed.
+- Database migration and recovery procedures are verified.
+- Production build succeeds.
+- Staging deployment smoke tests pass.
+- No unresolved critical or high-severity security or data-integrity defect remains.
+- All external dependencies are configured or explicitly documented as pending.
+- The operating organization approves the production release.
+
+If an external credential or infrastructure resource is unavailable, implement and test the available code paths and report the remaining deployment requirement honestly.
+
+Do not mark the complete application as production-approved while a critical workflow is still blocked.
+
+---
+
+# PART 21 — FINAL ENGINEERING DELIVERY REPORT
+
+At completion, provide the following report.
+
+## 1. Project status
+
+State whether the project is:
+
+- Development Complete.
+- Verified in Development.
+- Verified in Staging.
+- Blocked by External Dependencies.
+- Approved for Production.
+
+Do not claim production approval unless every required acceptance gate has passed.
+
+## 2. Architecture
+
+Document:
+
+- React architecture.
+- Express architecture.
+- PostgreSQL architecture.
+- Authentication.
+- Authorization.
+- Background jobs.
+- Media storage.
+- Email integration.
+- Analytics.
+- Deployment architecture.
+
+## 3. Feature implementation matrix
+
+For every module, provide:
+
+| Feature | Frontend | Backend | Database | Tests | Status |
+|---|---|---|---|---|---|
+| News CMS | Verified / Pending | Verified / Pending | Verified / Pending | Pass / Fail | Actual result |
+| Jobs | Actual result | Actual result | Actual result | Actual result | Actual result |
+| Advertising | Actual result | Actual result | Actual result | Actual result | Actual result |
+| CRM | Actual result | Actual result | Actual result | Actual result | Actual result |
+| Branding | Actual result | Actual result | Actual result | Actual result | Actual result |
+| Authentication | Actual result | Actual result | Actual result | Actual result | Actual result |
+| Analytics | Actual result | Actual result | Actual result | Actual result | Actual result |
+| System operations | Actual result | Actual result | Actual result | Actual result | Actual result |
+
+Extend the matrix to cover every module.
+
+## 4. Error resolution
+
+Report:
+
+- Errors identified.
+- Root causes.
+- Corrections implemented.
+- Remaining issues.
+- Build output.
+- Type-check results.
+- Lint results.
+- Test failures and resolutions.
+
+## 5. PostgreSQL evidence
+
+Report:
+
+- PostgreSQL version.
+- Database connectivity test.
+- Migration status.
+- Migration identifiers.
+- Transaction test results.
+- Data persistence test results.
+- Backup result.
+- Restore test result.
+
+Never reveal database passwords or sensitive configuration.
+
+## 6. Security evidence
+
+Report:
+
+- Authentication test results.
+- RBAC test results.
+- Unauthorized access test results.
+- IDOR protection.
+- File access protection.
+- Session security.
+- Rate limiting.
+- Dependency audit.
+- Remaining security findings.
+
+## 7. Deployment
+
+Provide:
+
+- Required environment variables.
+- Database setup commands.
+- Migration commands.
+- Seed commands.
+- Administrator bootstrap commands.
+- Development startup commands.
+- Test commands.
+- Production build commands.
+- Deployment commands.
+- Backup commands.
+- Restore instructions.
+
+## 8. Remaining blockers
+
+List anything still requiring:
+
+- Email provider credentials.
+- Object storage credentials.
+- Analytics credentials.
+- Hosting access.
+- Domain configuration.
+- DNS.
+- HTTPS.
+- Legal publisher verification.
+- Other external infrastructure.
+
+Never claim an external integration is live until it has been connected and tested.
+
+---
+
+# FINAL EXECUTION DIRECTIVE
+
+**Do not stop after reviewing the checklist. Execute it.**
+
+Inspect the existing NewsPro repository, preserve the original design and useful functionality, implement every missing production feature, fix existing errors, complete the React migration, connect the Express backend, verify PostgreSQL, secure every workflow and test the entire system.
+
+Use the existing `docs/ADMIN_SYSTEM_FLOW.md` as the administration operating specification.
+
+Keep the README, architecture documentation, API documentation, security documentation and deployment instructions synchronized with the actual implementation.
+
+Do not create duplicate or disconnected features.
+
+Do not replace real database operations with mock records.
+
+Do not create fake success messages.
+
+Do not hide errors.
+
+Do not claim a feature works until it has been tested.
+
+Do not leave a production-critical workflow unfinished and describe it as completed.
+
+When technical or external limitations genuinely prevent completion, finish everything possible and identify the exact blocker.
+
+**The standard of completion is simple: every required feature must exist in the actual code, operate through the correct business workflow, persist correctly, enforce security, handle failures, and pass its applicable verification tests.**
+
+The objective is to deliver NewsPro as a genuine commercial-grade digital publishing, recruitment, advertising and business-management platform.
+
+**Developed by Ebeneza Tech Solutions Ltd — Kampala, Uganda.**
+
+**Built with purpose. Engineered with precision. Verified for real-world operations.**
